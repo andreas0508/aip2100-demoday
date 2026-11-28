@@ -40,7 +40,15 @@
     .teaser .media-links a { display: block; min-height: 44px; padding: .55rem 0; color: var(--ink); text-decoration: none; }
     .media-links a > span { text-decoration: underline; text-underline-offset: .2em; }
     .media-links small { display: block; color: var(--muted); font-size: .9rem; }
-    .teaser .bottom { border: 0; }
+    .teaser .top.bottom {
+      border: 0;
+      flex-direction: column;
+      align-items: center;
+      gap: .25rem;
+      padding-block: 0 1rem;
+      text-align: center;
+    }
+    .teaser .top.bottom a { display: grid; place-items: center; min-height: 44px; }
     @media (min-width: 56rem) {
       .teaser { min-height: 100svh; display: flex; flex-direction: column; }
       .teaser main { flex: 1; display: flex; flex-direction: column; }
