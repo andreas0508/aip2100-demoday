@@ -60,7 +60,7 @@
         flex-direction: column;
         justify-content: space-between;
         gap: .65rem;
-        min-height: calc(100svh - 61px);
+        min-height: calc(100svh - 105px);
         padding-block: clamp(.8rem, 3svh, 1.5rem) max(.85rem, env(safe-area-inset-bottom));
       }
       .teaser .organizers { font-size: .82rem; margin-bottom: 0; }
@@ -76,9 +76,25 @@
       .teaser .mobile-program { display: none; }
       .teaser .desktop-program { display: block; }
     }
+    .teaser .event-banner {
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      min-height: 44px;
+      padding: .25rem 1rem;
+      border-bottom: 1px solid var(--line);
+      color: #ffa76b;
+      text-align: center;
+      text-decoration: none;
+      font-size: .875rem;
+    }
+    .event-banner:hover { text-decoration: underline; }
+    .bottom-registration { display: flex; justify-content: center; padding: 1rem; }
+    .bottom-registration .action { display: inline-flex; align-items: center; min-height: 44px; }
   </style>
 </head>
 <body class="teaser">
+  <a class="event-banner" href="#pamelding">AI Demo Day 7. desember · Påmelding</a>
   <header class="wrap top">
     <a class="wordmark" href="#start">AI Demo Day</a>
     <a class="action header-cta" href="https://event.checkin.no/234241">Reserver plass</a>
@@ -96,7 +112,7 @@
           <p class="venue"><strong>Storsalen menighet</strong><br>Kommandør T. I. Øgrims plass 4, Oslo</p>
         </div>
         <p class="mobile-program">Studentpresentasjoner og innlegg fra inviterte gjester. Mer programinfo kommer.</p>
-        <a class="action" href="https://event.checkin.no/234241">Meld deg på via Checkin</a>
+        <a id="pamelding" class="action" href="https://event.checkin.no/234241">Meld deg på via Checkin</a>
       </div>
     </section>
 
@@ -125,6 +141,7 @@
       </div>
     </div>
   </main>
+  <div class="bottom-registration"><a class="action" href="https://event.checkin.no/234241">Meld deg på</a></div>
   <footer class="wrap top bottom"><span>NLA Høgskolen &amp; Gokstad Akademiet</span><a href="/arrangementer/">Tidligere arrangementer</a></footer>
 </body>
 </html>
