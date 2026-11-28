@@ -29,7 +29,8 @@
     .teaser .facts p { font-size: 1rem; }
     .teaser .hero .action { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding-inline: 1.3rem; }
     .mobile-program { display: none; }
-    .details-band { background: #232823; }
+    .teaser { --details-background: #232823; }
+    .details-band { background: var(--details-background); }
     .details-layout { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1.6rem clamp(2rem, 5vw, 5rem); padding-block: clamp(1.35rem, 2.7vw, 2.5rem); }
     .details-layout h2 { font-size: clamp(1.35rem, 2.4vw, 2rem); margin-bottom: .7rem; }
     .details-layout .brief { display: block; background: none; border: 0; padding: 0; }
@@ -97,7 +98,12 @@
       font-size: .875rem;
     }
     .event-banner:hover { text-decoration: underline; }
-    .bottom-registration { display: flex; justify-content: center; padding: 1rem; }
+    .bottom-registration {
+      display: flex;
+      justify-content: center;
+      padding: 1rem 1rem 1.25rem;
+      background: linear-gradient(var(--details-background), var(--paper));
+    }
     .bottom-registration .action { display: inline-flex; align-items: center; min-height: 44px; }
   </style>
 </head>
