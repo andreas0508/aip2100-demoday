@@ -741,12 +741,59 @@
                 gap: 1rem;
             }
         }
+        header {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            gap: .55rem .75rem;
+        }
+
+        .december-banner {
+            grid-column: 1 / -1;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-content: center;
+            gap: 0 .45rem;
+            min-height: 44px;
+            padding: .25rem .5rem;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-secondary);
+            font-size: .875rem;
+            line-height: 1.4;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .december-banner strong { color: var(--accent-hover); }
+        .december-banner:hover strong { text-decoration: underline; }
+
+        .december-cta {
+            display: flex;
+            width: fit-content;
+            max-width: 100%;
+            min-height: 44px;
+            align-items: center;
+            justify-content: center;
+            margin: 1.5rem auto 0;
+            text-align: center;
+        }
+
+        .december-banner:focus-visible, .december-cta:focus-visible {
+            outline: 2px solid var(--accent-hover);
+            outline-offset: 3px;
+        }
+
+        .hero { padding-top: clamp(8rem, 15vh, 10rem); }
     </style>
 </head>
 <body>
 
     <!-- Header -->
     <header>
+        <a class="december-banner" href="/nla-gokstad">
+            <strong>AI Demo Day 7. desember</strong>
+            <span>NLA Høgskolen &amp; Gokstad Akademiet</span>
+        </a>
         <div class="logo">HØYSKOLEN KRISTIANIA · AIP2100, AI I PRAKSIS</div>
         <a href="https://event.checkin.no/222792/ai-demo-day" class="nav-cta" target="_blank">Reserver plass</a>
     </header>
@@ -1336,6 +1383,7 @@
                 <a href="https://event.checkin.no/222792/ai-demo-day" target="_blank">Reserver plass</a>
             </div>
         </div>
+        <a class="nav-cta december-cta" href="/nla-gokstad">Se AI Demo Day 7. desember <span aria-hidden="true">&nbsp;→</span></a>
     </footer>
 
     <script>
